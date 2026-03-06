@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% if rate_limited %}
+  <div class="flash danger">
+    Too many login attempts. Please wait a minute and try again.
+  </div>
+{% endif %}
+
+
+  <h2>Login</h2>
+  <form method="POST">
+    <label>Email</label>
+    <input type="email" name="email" required />
+
+    <label>Password</label>
+    <input type="password" name="password" required />
+
+    <button type="submit">Login</button>
+  </form>
+{% endblock %}

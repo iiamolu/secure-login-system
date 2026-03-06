@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>Secure Login System</h1>
+  <p>This is the home page.</p>
+
+  {% if current_user.is_authenticated %}
+    <p>You are logged in as <strong>{{ current_user.email }}</strong>.</p>
+  {% else %}
+    <p>Please register or log in.</p>
+  {% endif %}
+{% endblock %}
